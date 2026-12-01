@@ -4,9 +4,13 @@
   "private": true,
   "source": "src/html/*.html",
   "scripts": {
-    "package": "bunx parcel build --public-url . --no-source-maps"
+    "dev": "live-server src --open=html/index.html",
+  "package": "bunx parcel build --public-url . --no-source-maps",
+  "lint": "biome lint src",
+  "fmt": "biome format --write"
   },
   "devDependencies": {
-    "parcel": "^2.12.0"
+    "@biomejs/biome": "^2.6.9",
+    "live-server": "^1.2.2"
   }
 }
