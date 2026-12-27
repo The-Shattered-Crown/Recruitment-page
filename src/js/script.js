@@ -1,5 +1,5 @@
 const htmlClass = document.documentElement.classList
-const darkmodeButton = document.getElementById("darkmode-button")
+const darkmodeButton = document.getElementById("darkmode-toggle")
 const darkmode = sessionStorage.getItem("darkmodeState") === "true"
 
 htmlClass.toggle("darkmode", darkmode)
