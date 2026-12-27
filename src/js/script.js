@@ -1,11 +1,10 @@
 const htmlClass = document.documentElement.classList
-const darkModeButton = document.getElementById("darkmode-button")
+const darkmodeButton = document.getElementById("darkmode-button")
+const darkmode = sessionStorage.getItem("darkmodeState") === "true"
 
-if (JSON.parse(sessionStorage.getItem("darkMode")) === true) {
-  htmlClass.toggle("darkmode")
-}
+htmlClass.toggle("darkmode", darkmode)
 
-darkModeButton.addEventListener("click", () => {
+darkmodeButton.addEventListener("click", () => {
   htmlClass.toggle("darkmode")
-  sessionStorage.setItem("darkMode", darkMode)
+  sessionStorage.setItem("darkmodeState", !darkmode)
 })

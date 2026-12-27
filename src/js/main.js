@@ -37,14 +37,13 @@ form.addEventListener("keydown", (clicked) => {
     ForwardIndex?.focus()
   } else if (key === "ArrowUp") {
     BackwardIndex?.focus()
-  } else {
-    textFields[Number(key)]?.focus()
   }
 })
 
 document.addEventListener("keydown", (clicked) => {
   const key = clicked.key
 
+  textFields[Number(key)]?.focus()
   if (key === "4") {
     checkbox.checked = !checkbox.checked
     form.dispatchEvent(new Event("input"))

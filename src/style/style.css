@@ -15,7 +15,7 @@
   overflow-x: hidden;
   transition-property: background-color, accent-color, color, filter;
   transition-duration: 200ms;
-  transition-timing-function: ease-in;
+  transition-timing-function: ease-in-out;
 }
 html {
   background-color: #fffaf0;
